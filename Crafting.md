@@ -4,11 +4,11 @@ Crafting in DecoPlus (as of v0.20) is broken down into two categories:
 
 In this section, we will break down both.
 
-+ Colored Materials: 
+**Colored Materials:** 
 
 Colored materials such as colored wood or colored stone can be crafted using their respective materials and pumpkins. 
 
-**Colored Materials**
+**Colored Materials and their recipes**
 *  Colored Stone - 100 Sandstone + 1 Pumpkin
 *  Colored Wood - 100 OakLog + 1 Pumpkin 
 
@@ -25,7 +25,7 @@ Colored materials such as colored wood or colored stone can be crafted using the
 
 These "Core" items can then be combined with different bars to make new ingots in a furnace. 
 
-**Deco Bars**
+**Deco Bars Recipes**
 *  Light Bar - Mycellium Bar + Light Core
 *  Ice Bar - Glacial Bar + Ice Core
 *  Void Bar - Tungsten Bar + Void Core

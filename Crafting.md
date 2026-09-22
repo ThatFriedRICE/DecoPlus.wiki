@@ -9,7 +9,7 @@ In this section, we will break down both.
 
 Colored materials such as colored wood or colored stone can be crafted using their respective materials and pumpkins. 
 
-![Colored Materials Crafting Example](https://github.com/ThatFriedRICE/DecoPlus/blob/main/b1pb9e.gif?raw=true)
+[Colored Materials Crafting Example](https://github.com/ThatFriedRICE/DecoPlus/blob/main/b1pb9e.gif?raw=true)
 
 ```diff
 + **Core items**

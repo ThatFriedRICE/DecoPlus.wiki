@@ -9,16 +9,17 @@ In this section, we will break down both.
 
 Colored materials such as colored wood or colored stone can be crafted using their respective materials and pumpkins. 
 
-<div style="width:129px;max-width:100%;"><div style="height:0;padding-bottom:77.52%;position:relative;"><iframe width="129" height="100" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameBorder="0" src="https://imgflip.com/embed/b1pa5v"></iframe></div><p><a href="https://imgflip.com/gif/b1pa5v">via Imgflip</a></p></div>
+<img width="129" height="100" alt="b1pa5v" src="https://github.com/user-attachments/assets/61852ae3-5e7b-4186-977c-f62344418f79" />
 
 ```diff
 + **Core items**
 
 Core items can be crafted by using their respective crafting materials.
 
-<div style="width:177px;max-width:100%;"><div style="height:0;padding-bottom:59.89%;position:relative;"><iframe width="177" height="106" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameBorder="0" src="https://imgflip.com/embed/b1pacm"></iframe></div><p><a href="https://imgflip.com/gif/b1pacm">via Imgflip</a></p></div>
+<img width="177" height="106" alt="b1pacm" src="https://github.com/user-attachments/assets/43860410-750d-497c-98cc-5a7c74e32650" />
 
 These "Core" items can then be combined with different bars to make new ingots. 
 
-<div style="width:75px;max-width:100%;"><div style="height:0;padding-bottom:22.67%;position:relative;"><iframe width="75" height="17" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameBorder="0" src="https://imgflip.com/embed/b1pb9e"></iframe></div><p><a href="https://imgflip.com/gif/b1pb9e">via Imgflip</a></p></div>
+<img width="75" height="17" alt="b1pb9e" src="https://github.com/user-attachments/assets/dd22f318-bec9-4639-ab46-8cd28e048eab" />
+
 

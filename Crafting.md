@@ -9,7 +9,7 @@ In this section, we will break down both.
 
 Colored materials such as colored wood or colored stone can be crafted using their respective materials and pumpkins. 
 
-**Colored Materials:**
+**Colored Materials**
 *  Colored Stone - 100 Sandstone + 1 Pumpkin
 *  Colored Wood - 100 OakLog + 1 Pumpkin 
 
@@ -18,7 +18,7 @@ Colored materials such as colored wood or colored stone can be crafted using the
 
 "Core" items can be crafted by using their respective crafting materials.
 
-**Core items and their recipes:**
+**Core items and their recipes**
 *  Light Core - 2 Cave Glow + 1 Quartz
 *  Ice Core - 2 Glacial Shards + 1 Quartz
 *  Magma Core - 2 Firemone + 1 Quartz
@@ -27,7 +27,7 @@ Colored materials such as colored wood or colored stone can be crafted using the
 
 These "Core" items can then be combined with different bars to make new ingots in a furnace. 
 
-**Deco Bars:**
+**Deco Bars**
 *  Light Bar - Mycellium Bar + Light Core
 *  Ice Bar - Glacial Bar + Ice Core
 *  Void Bar - Tungsten Bar + Void Core

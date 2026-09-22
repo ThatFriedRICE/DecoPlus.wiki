@@ -4,8 +4,10 @@ Crafting in DecoPlus (as of v0.20) is broken down into two categories:
 
 In this section, we will break down both.
 
+
 ```diff
 + Colored Materials: 
+...diff
 
 Colored materials such as colored wood or colored stone can be crafted using their respective materials and pumpkins. 
 
@@ -15,6 +17,7 @@ Colored materials such as colored wood or colored stone can be crafted using the
 
 ```diff
 + Core items
+```diff
 
 "Core" items can be crafted by using their respective crafting materials.
 

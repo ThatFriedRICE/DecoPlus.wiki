@@ -5,7 +5,7 @@ Crafting in DecoPlus (as of v0.20) is broken down into two categories:
 In this section, we will break down both.
 
 ```diff
-+ **Colored Materials:** 
++ Colored Materials: 
 
 Colored materials such as colored wood or colored stone can be crafted using their respective materials and pumpkins. 
 
@@ -14,7 +14,7 @@ Colored materials such as colored wood or colored stone can be crafted using the
 *  Colored Wood - 100 OakLog + 1 Pumpkin 
 
 ```diff
-+ **Core items**
++ Core items
 
 "Core" items can be crafted by using their respective crafting materials.
 

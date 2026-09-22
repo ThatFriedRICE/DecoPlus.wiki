@@ -12,7 +12,7 @@ Colored materials such as colored wood or colored stone can be crafted using the
 *  Colored Stone - 100 Sandstone + 1 Pumpkin
 *  Colored Wood - 100 OakLog + 1 Pumpkin 
 
-+ Core items
+**Core items**
 
 "Core" items can be crafted by using their respective crafting materials.
 
